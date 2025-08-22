@@ -6,21 +6,21 @@ This script helps you stay in control of your Windows notifications. You can que
 
 [![PowerShell 5.1+](badge)] [![Windows 10/11](badge)] [![License](badge)]
 
-1. The Problem
+# 1. The Problem
 
 Constant notification interruptions during deep work.
 Missing important notifications when in Do Not Disturb.
 No native Windows solution for smart notification management.
 Developers/admins losing focus during critical tasks.
 
-2. The Solution
+# 2. The Solution
 
 Queue Control: Hold notifications until you're ready.
 Batch Release: Review and release notifications in batches.
 Focus Sessions: Set time-based focus periods.
 Smart Filtering: Prioritize critical system alerts.
 
-3. Quick Start
+# 3. Quick Start
 Prerequisites
 
 Windows 10/11
@@ -34,23 +34,36 @@ git clone https://github.com/Baye8946/FocusModeScript
 cd FocusMode
 .\FocusMode.ps1 -Help
 
-# Start focus mode (queue all notifications)
+ Start focus mode (queue all notifications)
 .\FocusMode.ps1 -Start
 
-# Release queued notifications
+ Release queued notifications
 .\FocusMode.ps1 -Release
 
-# Focus for 2 hours then auto-release
+ Focus for 2 hours then auto-release
 .\FocusMode.ps1 -FocusTime 120
 
-4. Detailed Command Reference
+# 4. Detailed Command Reference
 Core Commands
 
+. "C:\MockADLab\Focus Assist Script for Win 10&11.ps1" -EnableFocus
+
+Id     Name            PSJobTypeName   State         HasMoreData     Location             Command
+--     ----            -------------   -----         -----------     --------             -------
+1      Job1            BackgroundJob   Running       True            localhost            …
+Focus mode enabled. Notifications from Slack,MicrosoftTeams,Chrome are being queued.
+Run script with -DisableFocus to release notifications.
+
+PS C:\Windows\System32> . 'C:\MockADLab\Focus Assist Script for Win 10&11.ps1' -DisableFocus
+Notification Summary:
+[2025-08-22 12:13:53] Slack: Sample notification from Slack
+Focus mode disabled. All queued notifications released.
 
 
-5. PowerShell-Specific Details
+# 5. PowerShell-Specific Details
 Execution Policy
-powershellSet-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 Compatibility-- PowerShell 5.1 and PowerShell 7.x
 
@@ -58,23 +71,23 @@ Features-- Basic queuing, advanced filtering, auto-scheduling.
 
 Required Modules/Dependencies
 
-Built-in Windows APIs (no external modules required)
+- Built-in Windows APIs (no external modules required)
 
-6. Advanced Usage
+# 6. Advanced Usage
 Integration Examples
 
-Task Scheduler integration
-IDE/Editor plugins
-Batch scripts for development workflows
-System monitoring integration
+- Task Scheduler integration
+- IDE/Editor plugins
+- Batch scripts for development workflows
+- System monitoring integration
 
 Configuration
 
-Config file location and options
-Customizing notification priorities
-Setting up automated schedules
+- Config file location and options
+- Customizing notification priorities
+- Setting up automated schedules
 
-7. Troubleshooting
+# 7. Troubleshooting
 Common Issues
 
 "Access Denied" errors → Run as Administrator
@@ -83,16 +96,18 @@ Queue not working → Verify Windows version compatibility
 
 Logging and Debugging
 
-Log file locations
-Verbose mode options
-How to report issues
+- Log file locations
+- Verbose mode options
+- How to report issues
 
-8. Technical Details
+# 8. Technical Details
 How It Works
 
-Windows Registry modifications
-WinRT API interactions
-Focus Assist integration
+- Windows Registry modifications
+- WinRT API interactions
+- Focus Assist integration
+
+# File Structure
 
 FocusMode/
 ├── FocusMode.ps1          # Main script
@@ -100,7 +115,7 @@ FocusMode/
 ├── LICENSE                # License information
 └── docs/                  # Additional documentation
 
-9. Footer
+# 9. Footer
 License
 MIT License - see LICENSE file
 Author
@@ -112,3 +127,10 @@ PowerShell community resources
 
 Changelog
 Link to CHANGELOG.md or releases page
+
+
+
+
+
+
+
