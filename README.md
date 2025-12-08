@@ -122,8 +122,8 @@ Author
 Alfa Baye
 
 Acknowledgments
-Windows Toast Notification APIs
-PowerShell community resources
+Windows Toast Notification APIs <br>
+PowerShell community resources <br>
 
 
 
