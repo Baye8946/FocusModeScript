@@ -4,72 +4,73 @@ This script helps you stay in control of your Windows notifications. You can que
 
 <img width="1911" height="524" alt="Screenshot 2025-08-22 100112" src="https://github.com/user-attachments/assets/c3742c9c-fd6f-4ea9-8bac-7c57f093599b" />
 
-[![PowerShell 5.1+](badge)] [![Windows 10/11](badge)] [![License](badge)]
+
 
 # 1. The Problem
 
-Constant notification interruptions during deep work.
-Missing important notifications when in Do Not Disturb.
-No native Windows solution for smart notification management.
-Developers/admins losing focus during critical tasks.
+Constant notification interruptions during deep work. <br>
+Missing important notifications when in Do Not Disturb. <br>
+No native Windows solution for smart notification management. <br>
+Developers/admins losing focus during critical tasks. <br>
 
 # 2. The Solution
 
-Queue Control: Hold notifications until you're ready.
-Batch Release: Review and release notifications in batches.
-Focus Sessions: Set time-based focus periods.
-Smart Filtering: Prioritize critical system alerts.
+Queue Control: Hold notifications until you're ready. <br>
+Batch Release: Review and release notifications in batches. <br>
+Focus Sessions: Set time-based focus periods.<br>
+Smart Filtering: Prioritize critical system alerts.<br>
 
 # 3. Quick Start
 Prerequisites
 
-Windows 10/11
-PowerShell 5.1 or 7.x
+Windows 10/11 <br>
+PowerShell 5.1 or 7.x <br>
 Administrator privileges (recommended)
 
 
 # Download and run
 git clone https://github.com/Baye8946/FocusModeScript
 
-cd FocusMode
-.\FocusMode.ps1 -Help
+cd FocusMode <br>
+.\FocusMode.ps1 -Help <br>
 
- Start focus mode (queue all notifications)
-.\FocusMode.ps1 -Start
+ Start focus mode (queue all notifications) <br>
+.\FocusMode.ps1 -Start <br>
 
- Release queued notifications
-.\FocusMode.ps1 -Release
+ Release queued notifications <br>
+.\FocusMode.ps1 -Release <br>
 
- Focus for 2 hours then auto-release
-.\FocusMode.ps1 -FocusTime 120
+ Focus for 2 hours then auto-release <br>
+.\FocusMode.ps1 -FocusTime 120 <br>
 
 # 4. Detailed Command Reference
 Core Commands
 
 . "C:\MockADLab\Focus Assist Script for Win 10&11.ps1" -EnableFocus
 
-Id     Name            PSJobTypeName   State         HasMoreData     Location             Command
---     ----            -------------   -----         -----------     --------             -------
-1      Job1            BackgroundJob   Running       True            localhost            …
-Focus mode enabled. Notifications from Slack,MicrosoftTeams,Chrome are being queued.
-Run script with -DisableFocus to release notifications.
+| Id      |   Name      |   PSJobTypeName |  State   |  HasMoreData  |   Location    |         Command | <br>
+|:------  |  : ------:  |   :------:      | :-------:| :------:      | :------:      |     -------:    | <br>
+|1        |  Job1       |   BackgroundJob |  Running |      True     |   localhost   |         …       | <br>
 
-PS C:\Windows\System32> . 'C:\MockADLab\Focus Assist Script for Win 10&11.ps1' -DisableFocus
-Notification Summary:
-[2025-08-22 12:13:53] Slack: Sample notification from Slack
-Focus mode disabled. All queued notifications released.
+Focus mode enabled. Notifications from Slack,MicrosoftTeams,Chrome are being queued. <br>
+Run script with -DisableFocus to release notifications.<br>
+
+PS C:\Windows\System32> . 'C:\MockADLab\Focus Assist Script for Win 10&11.ps1' -DisableFocus <br>
+Notification Summary:<br>
+[2025-08-22 12:13:53] Slack: Sample notification from Slack <br>
+Focus mode disabled. All queued notifications released. <br>
 
 
 # 5. PowerShell-Specific Details
-Execution Policy
+Execution Policy <br>
 
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser <br>
 
-Compatibility-- PowerShell 5.1 and PowerShell 7.x
+Compatibility-- PowerShell 5.1 and PowerShell 7.x <br>
 
-Features-- Basic queuing, advanced filtering, auto-scheduling.
+Features-- Basic queuing, advanced filtering, auto-scheduling. <br>
 
-Required Modules/Dependencies
+Required Modules/Dependencies <br>
 
 - Built-in Windows APIs (no external modules required)
 
@@ -90,9 +91,9 @@ Configuration
 # 7. Troubleshooting
 Common Issues
 
-"Access Denied" errors → Run as Administrator
-Notifications still showing → Check Windows Focus Assist settings
-Queue not working → Verify Windows version compatibility
+"Access Denied" errors → Run as Administrator. <br>
+Notifications still showing → Check Windows Focus Assist settings. <br>
+Queue not working → Verify Windows version compatibility. <br>
 
 Logging and Debugging
 
@@ -116,8 +117,7 @@ FocusMode/
 └── docs/                  # Additional documentation
 
 # 9. Footer
-License
-MIT License - see LICENSE file
+
 Author
 Alfa Baye
 
@@ -125,8 +125,7 @@ Acknowledgments
 Windows Toast Notification APIs
 PowerShell community resources
 
-Changelog
-Link to CHANGELOG.md or releases page
+
 
 
 
